@@ -43,6 +43,7 @@
   @media (prefers-color-scheme: dark) { .brand .light { display: none; } .brand .dark { display: block; } }
   .navlink { font-weight: 600; font-size: 15px; text-decoration: none; color: var(--ink-muted); padding: 10px 0; }
   .navlink:hover { color: var(--ink); }
+  .topnav { display: flex; gap: 20px; }
   h1 { margin: 0 0 16px; line-height: 0.9; letter-spacing: -0.02em; }
   h1 span { display: block; }
   h1 .soft { font-weight: 300; font-size: clamp(40px, 10vw, 56px); }
@@ -60,7 +61,7 @@
     <img class="dark" src="../assets/icon-dark.png" alt="">
     Louie
   </a>
-  <a class="navlink" href="../">Home</a>
+  <nav class="topnav"><a class="navlink" href="../support/">Support</a><a class="navlink" href="../">Home</a></nav>
 </header>
 
 <h1><span class="soft">Privacy</span><span class="heavy">policy.</span></h1>
@@ -80,6 +81,7 @@
 
 <h2>Contact</h2>
 <p>Questions: <a href="mailto:dennis@thoughtandtheory.com">dennis@thoughtandtheory.com</a></p>
+<p>Help using Louie: <a href="../support/">Support</a></p>
 
 <footer>Last updated: November 30, 2026.</footer>
 </body>
