@@ -3,6 +3,9 @@
 The public site for Louie: a home page, [release notes](https://thoughtandtheory.github.io/louie-app/releases/) and the [privacy policy](https://thoughtandtheory.github.io/louie-app/privacy/).
 The app itself lives in a private repo; the privacy page is copied from its `docs/privacy/index.html`.
 
+The privacy and support pages also have Japanese versions (`ja/privacy/`, `ja/support/`). The English ones are the ones that count: change those first, then
+the Japanese. Labels on the Japanese support page match the app's Japanese, and the tone follows the app repo's `docs/notes/japanese-voice.md`.
+
 The release notes page (`releases/index.html`) is made by the app repo's `scripts/release-notes.sh` from its
 `docs/release-notes.md` and pushed here after each TestFlight build. Don't edit it here: it is overwritten.
 
